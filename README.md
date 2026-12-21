@@ -1,7 +1,7 @@
 # DemoTenant Switchboard
 
 [![CI](https://github.com/KanadeK/demotenant-switchboard/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/demotenant-switchboard/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/KanadeK/demotenant-switchboard?display_name=tag)](https://github.com/KanadeK/demotenant-switchboard/releases)
 
 DemoTenant Switchboard generates resettable SaaS demo tenants, personas, business records, and Playwright tour scripts from YAML scenario recipes. It is for presales, solution engineering, DevRel, training, and SaaS teams who need believable demo data without copying real customer data.
